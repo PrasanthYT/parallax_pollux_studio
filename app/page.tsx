@@ -38,8 +38,8 @@ function GithubIcon() {
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-white text-black dark:bg-black dark:text-white font-sans">
-      <header className="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-black/80 backdrop-blur-md">
+    <div className="flex flex-col min-h-screen bg-white text-black font-sans">
+      <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/80 backdrop-blur-md">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between max-w-5xl">
           <Link href="/">
             <Logo />
@@ -47,7 +47,7 @@ export default function Home() {
           <a
             href="https://next.open-store.io/app/parallax.pollux/"
             target="_blank"
-            className="inline-flex items-center gap-2 px-4 py-2 bg-black text-white dark:bg-white dark:text-black rounded-lg font-medium text-sm hover:opacity-90 transition-opacity"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-black text-white rounded-lg font-medium text-sm hover:opacity-90 transition-opacity"
           >
             <span>Download</span>
           </a>
@@ -70,7 +70,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
               App Trust & Transparency for Ubuntu Touch
             </h1>
-            <p className="text-xl text-gray-600 dark:text-gray-400">
+            <p className="text-xl text-gray-600">
               Parallax helps users understand the trustworthiness of apps on their device — calmly, transparently, and locally.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-4 items-center">
@@ -88,7 +88,7 @@ export default function Home() {
                 />
               </a>
               <a
-                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 py-3 bg-gray-100 text-gray-900 dark:bg-gray-800 dark:text-gray-100 rounded-lg font-medium text-sm hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 py-3 bg-gray-100 text-gray-900 rounded-lg font-medium text-sm hover:bg-gray-200 transition-colors"
                 target="_blank"
                 href="https://github.com/Pollux-Studio/parallax"
               >
@@ -99,36 +99,36 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="container mx-auto px-4 py-16 max-w-5xl border-t border-gray-100 dark:border-gray-800">
+        <section className="container mx-auto px-4 py-16 max-w-5xl border-t border-gray-100">
           <h2 className="text-2xl font-bold mb-8">Feature Overview</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="space-y-2">
               <h4 className="text-lg font-semibold">System Trust Overview</h4>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-gray-600 leading-relaxed">
                 A single screen answering “How healthy is my app ecosystem?”. Shows total installed apps and risk levels (low, medium, high). No panic. Just clarity.
               </p>
             </div>
             <div className="space-y-2">
               <h4 className="text-lg font-semibold">App Trust Score</h4>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-gray-600 leading-relaxed">
                 Each installed app receives a Trust Score (0–100) calculated locally using declared permissions, network access, update freshness, and confinement level.
               </p>
             </div>
             <div className="space-y-2">
               <h4 className="text-lg font-semibold">Human-Readable Explanations</h4>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-gray-600 leading-relaxed">
                 Instead of logs or jargon, Parallax explains risky behavior clearly. Example: “This app accesses the network frequently and hasn’t been updated in 14 months.”
               </p>
             </div>
             <div className="space-y-2">
               <h4 className="text-lg font-semibold">App-Level Detail View</h4>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-gray-600 leading-relaxed">
                 See detailed insights for each app: Trust score, Permission summary, Update history, and Risk explanation. No blocking. No judgement. Just insight.
               </p>
             </div>
             <div className="space-y-2">
               <h4 className="text-lg font-semibold">Privacy-First by Design</h4>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              <p className="text-gray-600 leading-relaxed">
                 100% on-device analysis. No internet access, no tracking, no analytics, and no background monitoring. Essential for community trust.
               </p>
             </div>
@@ -136,14 +136,14 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-gray-200 dark:border-gray-800 py-8 bg-gray-50 dark:bg-black/50">
+      <footer className="border-t border-gray-200 py-8 bg-gray-50">
         <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 max-w-5xl">
-          <span className="text-sm text-gray-500 dark:text-gray-400">
+          <span className="text-sm text-gray-500">
             © 2026 Parallax — A Pollux Studio Open Source Project <br />
             Built for trust, transparency, and secure software ecosystems.
           </span>
           <a
-            className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 text-gray-700 dark:bg-black dark:border-gray-700 dark:text-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50 transition-colors"
             target="_blank"
             href="https://github.com/Pollux-Studio/parallax"
           >
